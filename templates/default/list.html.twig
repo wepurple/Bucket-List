@@ -1,0 +1,43 @@
+
+{% extends "layout.html.twig" %}
+
+{% block title %}{% trans %} List of ideas{% endtrans %}{% endblock %}
+
+{% block main %}
+
+   <h2>{% trans %}List of my ideas{% endtrans %}</h2>
+
+    {% if ideas is empty %}
+      <p>{% trans %}No idea found{% endtrans %}</p>
+    {% else %}
+        {# Collecter les catégories présentes #}
+        {% set categoryNames = [] %}
+        {% for idea in ideas %}
+            {% set cname = idea.category ? idea.category.name : 'No category' %}
+            {% if cname not in categoryNames %}
+                {% set categoryNames = categoryNames|merge([cname]) %}
+            {% endif %}
+        {% endfor %}
+
+        {# Afficher par catégorie #}
+        {% for cname in categoryNames %}
+            <section class="category-block">
+                <h3>{{ cname|trans }}</h3>
+                <ul class="ideas">
+                    {% for idea in ideas %}
+                        {% if app.user and idea.author == app.user.username %}
+                            {% set ideaCat = idea.category ? idea.category.name : 'No category' %}
+                            {% if ideaCat == cname %}
+                                <li>
+                                    <a href="{{ path('id', {'id': idea.id}) }}">{{ idea.name }}</a>
+                                </li>
+                            {% endif %}
+                        {% endif %}
+                    {% endfor %}
+                </ul>
+            </section>
+        {% endfor %}
+
+    {% endif %}
+{% endblock %}
+

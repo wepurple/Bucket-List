@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible"
+          content="ie=edge">
+    <title>
+        {% block title %}Bucket-List{% endblock %}
+    </title>
+    <link rel="stylesheet" href="{{ asset("css/app.css") }}">
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,700" rel="stylesheet">
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
+</head>
+
+<body>
+<div class ="container">
+    <header>
+     {% if is_granted('IS_AUTHENTICATED_REMEMBERED') %}
+     <h1 class="welcome-message">{% trans with {'{username}': app.user.username} %}Bienvenue, {username} !{% endtrans %}</h1>
+     {%endif %}
+        <div class="site-title">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Antu_color-fill.svg">
+        <h1>Bucket-List</h1>
+        </div>
+        {%  include ('inc/nav.html.twig') %}
+        
+    </header>
+    <main>
+
+    {% for label , messages in app.flashes %}
+            {% for message in messages %}
+                <div class="flash flash-{{ label }}">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        {% endfor %}
+        {% block main %}{% endblock %}
+    </main>
+    <footer>
+        &copy; {{ "now"|date("Y") }} Bucket List
+    </footer>
+</div>
+</body>
+</html>

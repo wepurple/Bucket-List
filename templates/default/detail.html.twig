@@ -1,0 +1,22 @@
+{% extends "layout.html.twig" %}
+
+{% block title %}{{ idea.name ?? 'Détail' }}{% endblock %}
+
+{% block main %}
+    {% if idea is defined %}
+        <h1> {{idea.category.name ?? 'No category'}} </h1>
+       <h3>{{ idea.name }}</h3>
+       <div>{{ idea.description }}</div>
+       <p>{% trans %}Created on{% endtrans %} {{ idea.dateCreated ? idea.dateCreated|date("d/m/Y") : '—' }}</p>
+       <p>{% trans %}Author:{% endtrans %} {{ idea.author ?? '—' }}</p>
+
+       <a href="{{ path('app_idea_c_r_u_d_edit', {'id': idea.id}) }}"><button type="button">{% trans %}Edit{% endtrans %}</button></a>
+       
+       <form method="post" action="{{ path('app_idea_c_r_u_d_delete', {'id': idea.id}) }}" onsubmit="return confirm('{% trans %}Are you sure you want to delete this idea?{% endtrans %}');" style="display: inline;">
+           <input type="hidden" name="_token" value="{{ csrf_token('delete' ~ idea.id) }}">
+           <button type="submit">{% trans %}Delete{% endtrans %}</button>
+       </form>
+   
+       
+   {% endif %}
+{% endblock %}

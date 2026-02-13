@@ -1,0 +1,9 @@
+{% extends 'layout.html.twig' %} 
+{% block title %}{% trans %}Add an idea!{% endtrans %} | {{ parent() }}{% endblock %} 
+{% block main %} 
+<h2>{% trans %}Add an Idea{% endtrans %}</h2> 
+   {{ form_start(ideaForm) }}
+   {{ form_widget(ideaForm) }}
+   <button type="submit" class="btn btn-primary">{% trans %}Add{% endtrans %}</button>
+   {{ form_end(ideaForm) }}
+{% endblock %}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<title>Idea index</title>
+
+{% block body %}
+    <h1>Idea index</h1>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Description</th>
+                <th>Author</th>
+                <th>IsPublished</th>
+                <th>DateCreated</th>
+                <th>actions</th>
+            </tr>
+        </thead>
+        <tbody>
+        {% for idea in ideas %}
+            <tr>
+                <td>{{ idea.id }}</td>
+                <td>{{ idea.name }}</td>
+                <td>{{ idea.description }}</td>
+                <td>{{ idea.author }}</td>
+                <td>{{ idea.isPublished ? 'Yes' : 'No' }}</td>
+                <td>{{ idea.dateCreated ? idea.dateCreated|date('Y-m-d') : '' }}</td>
+                <td>
+                    <a href="{{ path('app_idea_c_r_u_d_show', {'id': idea.id}) }}">show</a>
+                    <a href="{{ path('app_idea_c_r_u_d_edit', {'id': idea.id}) }}">edit</a>
+                </td>
+            </tr>
+        {% else %}
+            <tr>
+                <td colspan="7">no records found</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+
+    <a href="{{ path('app_idea_c_r_u_d_new') }}">Create new</a>
+{% endblock %}

@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="fr" datatype="plaintext" original="file.ext">
+    <header>
+      <tool tool-id="symfony" tool-name="Symfony"/>
+    </header>
+    <body>
+      <trans-unit id="bpZYW06" resname="&lt;h1&gt;Welcome to Bucket-List!&lt;/h1&gt;&#10;    &lt;p&gt;It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like). &lt;/p&gt;">
+        <source>&lt;h1&gt;Welcome to Bucket-List!&lt;/h1&gt;
+    &lt;p&gt;It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like). &lt;/p&gt;</source>
+        <target><![CDATA[<h1>Bienvenue sur Bucket-List !</h1>
+    <p>C'est un fait établi depuis longtemps qu'un lecteur sera distrait par le contenu lisible d'une page lorsqu'il regarde sa mise en page. L'intérêt d'utiliser Lorem Ipsum est qu'il a une distribution de lettres plus ou moins normale, contrairement à l'utilisation de 'Contenu ici, contenu ici', ce qui le rend semblable à un anglais lisible. De nombreux packages de publication assistée par ordinateur et éditeurs de pages Web utilisent maintenant Lorem Ipsum comme texte de modèle par défaut, et une recherche de 'lorem ipsum' découvrira de nombreux sites Web encore à leurs débuts. Diverses versions ont évolué au fil des ans, parfois par accident, parfois intentionnellement (humour injecté et autres).</p>]]></target>
+      </trans-unit>
+      <trans-unit id="zZ9.ggB" resname="Created on">
+        <source>Created on</source>
+        <target>Crée le </target>
+      </trans-unit>
+      <trans-unit id="ImjIn4K" resname="Author:">
+        <source>Author:</source>
+        <target>Auteur :</target>
+      </trans-unit>
+      <trans-unit id="M.l1CPU" resname="Edit">
+        <source>Edit</source>
+        <target>Modifier</target>
+      </trans-unit>
+      <trans-unit id="G9ADH7r" resname="Are you sure you want to delete this idea?">
+        <source>Are you sure you want to delete this idea?</source>
+        <target>Êtes-vous sûr de vouloir supprimer cette idée ?</target>
+      </trans-unit>
+      <trans-unit id="Z_crX_u" resname="Delete">
+        <source>Delete</source>
+        <target>Supprimer</target>
+      </trans-unit>
+      <trans-unit id="iGBjhbE" resname=" Username">
+        <source> Username</source>
+        <target>Nom d'utilisateur</target>
+      </trans-unit>
+      <trans-unit id="S_DDv0J" resname=" Password">
+        <source> Password</source>
+        <target>Mot de passe</target>
+      </trans-unit>
+      <trans-unit id="4f3WEva" resname="Login">
+        <source>Login</source>
+        <target>Connexion</target>
+      </trans-unit>
+      <trans-unit id="q7cZMGD" resname=" Enregistrement">
+        <source> Enregistrement</source>
+        <target>Enregistrement</target>
+      </trans-unit>
+      <trans-unit id="fGfBzt6" resname="Register">
+        <source>Register</source>
+        <target>S'inscrire</target>
+      </trans-unit>
+      <trans-unit id="hMRsDUL" resname="Add an idea!">
+        <source>Add an idea!</source>
+        <target>Ajouter une idée !</target>
+      </trans-unit>
+      <trans-unit id=".psgmTt" resname="Add an Idea">
+        <source>Add an Idea</source>
+        <target>Ajouter une idée</target>
+      </trans-unit>
+      <trans-unit id="g.hyGgB" resname="Add">
+        <source>Add</source>
+        <target>Ajouter</target>
+      </trans-unit>
+      <trans-unit id="AgtZ_qo" resname=" List of ideas">
+        <source> List of ideas</source>
+        <target>Liste des idées</target>
+      </trans-unit>
+      <trans-unit id="rkkyfPq" resname="  &lt;h2&gt;List of my ideas&lt;/h2&gt; ">
+        <source>  &lt;h2&gt;List of my ideas&lt;/h2&gt; </source>
+        <target>Liste de mes idées</target>
+      </trans-unit>
+      <trans-unit id="rFjfkNn" resname="  &lt;p&gt;No idea found&lt;/p&gt; ">
+        <source>  &lt;p&gt;No idea found&lt;/p&gt; </source>
+        <target><![CDATA[<p>Aucune idée trouvée</p>]]></target>
+      </trans-unit>
+      
+      <trans-unit id="hOME13" resname="Home">
+        <source>Home</source>
+        <target>Accueil</target>
+      </trans-unit>
+      <trans-unit id="aB0UT14" resname="About Us">
+        <source>About Us</source>
+        <target>À propos</target>
+      </trans-unit>
+      <trans-unit id="l1ST15" resname="List">
+        <source>List</source>
+        <target>Liste</target>
+      </trans-unit>
+      <trans-unit id="cAT16" resname="Category">
+        <source>Category</source>
+        <target>Catégorie</target>
+      </trans-unit>
+      <trans-unit id="cR8IDE17" resname="Create an Idea">
+        <source>Create an Idea</source>
+        <target>Créer une idée</target>
+      </trans-unit>
+      <trans-unit id="l0G0UT18" resname="Logout">
+        <source>Logout</source>
+        <target>Déconnexion</target>
+      </trans-unit>
+      <trans-unit id="n0CAT19" resname="No category">
+        <source>No category</source>
+        <target>Sans catégorie</target>
+      </trans-unit>
+      <trans-unit id="aB0UT20" resname="&lt;p&gt;It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).&lt;/p&gt;">
+        <source>&lt;p&gt;It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).&lt;/p&gt;</source>
+        <target><![CDATA[<p>C'est un fait établi depuis longtemps qu'un lecteur sera distrait par le contenu lisible d'une page lorsqu'il regarde sa mise en page. L'intérêt d'utiliser Lorem Ipsum est qu'il a une distribution de lettres plus ou moins normale, contrairement à l'utilisation de 'Contenu ici, contenu ici', ce qui le rend semblable à un anglais lisible. De nombreux packages de publication assistée par ordinateur et éditeurs de pages Web utilisent maintenant Lorem Ipsum comme texte de modèle par défaut, et une recherche de 'lorem ipsum' découvrira de nombreux sites Web encore à leurs débuts. Diverses versions ont évolué au fil des ans, parfois par accident, parfois intentionnellement (humour injecté et autres).</p>]]></target>
+      </trans-unit>
+      <trans-unit id="uSERN21" resname="Username">
+        <source>Username</source>
+        <target>Nom d'utilisateur</target>
+      </trans-unit>
+      <trans-unit id="eMA1L22" resname="Email">
+        <source>Email</source>
+        <target>Email</target>
+      </trans-unit>
+      <trans-unit id="pASS23" resname="Password">
+        <source>Password</source>
+        <target>Mot de passe</target>
+      </trans-unit>
+      <trans-unit id="rEPEAT24" resname="Repeat Password">
+        <source>Repeat Password</source>
+        <target>Répéter le mot de passe</target>
+      </trans-unit>
+      <trans-unit id="pASSM25" resname="The password fields must match.">
+        <source>The password fields must match.</source>
+        <target>Les mots de passe doivent correspondre.</target>
+      </trans-unit>
+      <trans-unit id="nAME26" resname="Name">
+        <source>Name</source>
+        <target>Nom</target>
+      </trans-unit>
+      <trans-unit id="dESC27" resname="Description">
+        <source>Description</source>
+        <target>Description</target>
+      </trans-unit>
+      <trans-unit id="aUTH28" resname="Author">
+        <source>Author</source>
+        <target>Auteur</target>
+      </trans-unit>
+      <trans-unit id="wELCUSER" resname="Bienvenue, {username} !">
+        <source>Bienvenue, {username} !</source>
+        <target>Bienvenue, {username} !</target>
+      </trans-unit>
+      <trans-unit id="wELC29" resname="Welcome to Bucket-List!">
+        <source>Welcome to Bucket-List!</source>
+        <target>Bienvenue sur Bucket-List !</target>
+      </trans-unit>
+      <trans-unit id="l0REM30" resname="It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like). ">
+        <source>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like). </source>
+        <target>C'est un fait établi depuis longtemps qu'un lecteur sera distrait par le contenu lisible d'une page lorsqu'il regarde sa mise en page. L'intérêt d'utiliser Lorem Ipsum est qu'il a une distribution de lettres plus ou moins normale, contrairement à l'utilisation de 'Contenu ici, contenu ici', ce qui le rend semblable à un anglais lisible. De nombreux packages de publication assistée par ordinateur et éditeurs de pages Web utilisent maintenant Lorem Ipsum comme texte de modèle par défaut, et une recherche de 'lorem ipsum' découvrira de nombreux sites Web encore à leurs débuts. Diverses versions ont évolué au fil des ans, parfois par accident, parfois intentionnellement (humour injecté et autres). </target>
+      </trans-unit>
+      <trans-unit id="l1ST31" resname="List of my ideas">
+        <source>List of my ideas</source>
+        <target>Liste de mes idées</target>
+      </trans-unit>
+      <trans-unit id="n0ID32" resname="No idea found">
+        <source>No idea found</source>
+        <target>Aucune idée trouvée</target>
+      </trans-unit>
+      <trans-unit id="sP0RT33" resname="Sportif">
+        <source>Sportif</source>
+        <target>Sportif</target>
+      </trans-unit>
+      <trans-unit id="tRAV34" resname="Travel &amp; Adventures">
+        <source>Travel &amp; Adventures</source>
+        <target>Voyages &amp; Aventures</target>
+      </trans-unit>
+      <trans-unit id="hUM35" resname="Human Relations">
+        <source>Human Relations</source>
+        <target>Relations Humaines</target>
+      </trans-unit>
+      <trans-unit id="eNT36" resname="Entertainement">
+        <source>Entertainement</source>
+        <target>Divertissement</target>
+      </trans-unit>
+      <trans-unit id="0TH37" resname="Others">
+        <source>Others</source>
+        <target>Autres</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

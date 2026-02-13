@@ -1,0 +1,12 @@
+{% extends 'layout.html.twig' %}
+
+{% block title %}{% trans %} Enregistrement{% endtrans %}{% endblock %}
+
+{% block main %}
+    <h1>{% trans %}Register{% endtrans %}</h1>
+
+    {{ form_start(registerForm)}}
+    {{form_widget(registerForm)}}
+        <button type="submit" class="btn btn-primary">{% trans %}Register{% endtrans %}</button>
+    {{ form_end(registerForm) }}
+{% endblock %}
