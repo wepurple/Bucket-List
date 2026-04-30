@@ -1,14 +1,29 @@
 {% extends 'layout.html.twig' %}
 
-{% block title %}Login ! {{ parent() }}{% endblock %}
+{% block title %}{% trans %}Login{% endtrans %} | Bucket-List{% endblock %}
 
 {% block main %}
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            <h1>{% trans %}Welcome back{% endtrans %}</h1>
+            <p class="auth-subtitle">{% trans %}Log in to access your bucket list.{% endtrans %}</p>
 
-    <form method="post" 
-       <label for ="username">{% trans %} Username{% endtrans %}</label>
-       <input type="text" id="username" name="_username" required autofocus>
-         <label for ="pwd">{% trans %} Password{% endtrans %}</label>
-            <input type="password" id="pwd" name="_password" required>
-            <button type="submit" class="btn btn-primary">{% trans %}Login{% endtrans %}</button>
-    </form>
+            <form method="post">
+                <div>
+                    <label for="username">{% trans %}Username{% endtrans %}</label>
+                    <input type="text" id="username" name="_username" required autofocus autocomplete="username">
+                </div>
+                <div>
+                    <label for="pwd">{% trans %}Password{% endtrans %}</label>
+                    <input type="password" id="pwd" name="_password" required autocomplete="current-password">
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%;margin-top:8px;">{% trans %}Login{% endtrans %}</button>
+            </form>
+
+            <p class="auth-footer">
+                {% trans %}No account?{% endtrans %}
+                <a href="{{ path('user_register') }}">{% trans %}Register{% endtrans %}</a>
+            </p>
+        </div>
+    </div>
 {% endblock %}

@@ -179,6 +179,58 @@
         <source>Others</source>
         <target>Others</target>
       </trans-unit>
+      <trans-unit id="home_intro_title" resname="Turn your ideas into things to experience">
+        <source>Turn your ideas into things to experience</source>
+        <target>Turn your ideas into things to experience</target>
+      </trans-unit>
+      <trans-unit id="home_intro_text" resname="Keep your wishes, projects and future adventures in one clear place. Add an idea, organize it, then come back when it is time to make it happen.">
+        <source>Keep your wishes, projects and future adventures in one clear place. Add an idea, organize it, then come back when it is time to make it happen.</source>
+        <target>Keep your wishes, projects and future adventures in one clear place. Add an idea, organize it, then come back when it is time to make it happen.</target>
+      </trans-unit>
+      <trans-unit id="home_how_it_works" resname="How it works">
+        <source>How it works</source>
+        <target>How it works</target>
+      </trans-unit>
+      <trans-unit id="home_step_write" resname="Write down your ideas">
+        <source>Write down your ideas</source>
+        <target>Write down your ideas</target>
+      </trans-unit>
+      <trans-unit id="home_step_sort" resname="Sort them by category">
+        <source>Sort them by category</source>
+        <target>Sort them by category</target>
+      </trans-unit>
+      <trans-unit id="home_step_follow" resname="Follow your personal list">
+        <source>Follow your personal list</source>
+        <target>Follow your personal list</target>
+      </trans-unit>
+      <trans-unit id="home_benefits" resname="Bucket-List benefits">
+        <source>Bucket-List benefits</source>
+        <target>Bucket-List benefits</target>
+      </trans-unit>
+      <trans-unit id="home_simple" resname="Simple">
+        <source>Simple</source>
+        <target>Simple</target>
+      </trans-unit>
+      <trans-unit id="home_simple_text" resname="A focused space to save an idea in a few seconds.">
+        <source>A focused space to save an idea in a few seconds.</source>
+        <target>A focused space to save an idea in a few seconds.</target>
+      </trans-unit>
+      <trans-unit id="home_organized" resname="Organized">
+        <source>Organized</source>
+        <target>Organized</target>
+      </trans-unit>
+      <trans-unit id="home_organized_text" resname="Categories help you find your travel, sport or personal goals quickly.">
+        <source>Categories help you find your travel, sport or personal goals quickly.</source>
+        <target>Categories help you find your travel, sport or personal goals quickly.</target>
+      </trans-unit>
+      <trans-unit id="home_personal" resname="Personal">
+        <source>Personal</source>
+        <target>Personal</target>
+      </trans-unit>
+      <trans-unit id="home_personal_text" resname="Your list stays connected to your account and your own ideas.">
+        <source>Your list stays connected to your account and your own ideas.</source>
+        <target>Your list stays connected to your account and your own ideas.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

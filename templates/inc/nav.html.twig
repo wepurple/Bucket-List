@@ -3,25 +3,23 @@
         <li><a href="{{ path('home') }}">{% trans %}Home{% endtrans %}</a></li>
         <li><a href="{{ path('aboutus') }}">{% trans %}About Us{% endtrans %}</a></li>
         <li><a href="{{ path('list') }}">{% trans %}List{% endtrans %}</a></li>
-    
+
         {% if is_granted('ROLE_ADMIN') %}
-        <li><a href="{{ path('category') }}">{% trans %}Category{% endtrans %}</a></li>
+            <li><a href="{{ path('category') }}">{% trans %}Categories{% endtrans %}</a></li>
         {% endif %}
+
         {% if is_granted('IS_AUTHENTICATED_REMEMBERED') %}
-        <li><a href="{{ path('idea_create') }}">{% trans %}Create an Idea{% endtrans %}</a></li>
-        <li><a href="{{ path('logout') }}">{% trans %}Logout{% endtrans %}</a></li>
-        {# <li class="nav-user">{{ app.user.username }}</li> #}
+            <li class="nav-cta"><a href="{{ path('idea_create') }}">{% trans %}+ New Idea{% endtrans %}</a></li>
+            <li><a href="{{ path('logout') }}">{% trans %}Logout{% endtrans %}</a></li>
         {% else %}
-        <li><a href="{{ path('user_register') }}">{% trans %}Register{% endtrans %}</a></li>
-        <li><a href="{{ path('login') }}">{% trans %}Login{% endtrans %}</a></li>
+            <li><a href="{{ path('user_register') }}">{% trans %}Register{% endtrans %}</a></li>
+            <li class="nav-cta"><a href="{{ path('login') }}">{% trans %}Login{% endtrans %}</a></li>
         {% endif %}
-         {% for l in locales %}
+
+        {% for l in locales %}
             {% if l != app.request.locale %}
-                <li><a href="{{path('change_locale', {'locale': l})}}"><img src="{{asset('img/' ~ l ~ '.png')}}" alt="{{ l }}"></a></li>
+                <li class="nav-locale"><a href="{{ path('change_locale', {'locale': l}) }}"><img src="{{ asset('img/' ~ l ~ '.png') }}" alt="{{ l }}"></a></li>
             {% endif %}
         {% endfor %}
-  
-
-        
     </ul>
 </nav>

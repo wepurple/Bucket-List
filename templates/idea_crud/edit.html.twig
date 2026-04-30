@@ -1,13 +1,16 @@
-<!DOCTYPE html>
+{% extends 'layout.html.twig' %}
 
-<title>Edit Idea</title>
+{% block title %}{% trans %}Edit Idea{% endtrans %} | Bucket-List{% endblock %}
 
-{% block body %}
-    <h1>Edit Idea</h1>
-
-    {{ include('idea_crud/_form.html.twig', {'button_label': 'Update'}) }}
-
-    <a href="{{ path('app_idea_c_r_u_d_index') }}">back to list</a>
-
-    {{ include('idea_crud/_delete_form.html.twig') }}
+{% block main %}
+    <div class="page-header">
+        <h1>{% trans %}Edit Idea{% endtrans %}</h1>
+    </div>
+    <div class="form-card">
+        {{ include('idea_crud/_form.html.twig', {'button_label': 'Update'}) }}
+        <div style="margin-top:16px;display:flex;gap:10px;align-items:center;">
+            <a class="btn btn-secondary" href="{{ path('list') }}">&#8592; {% trans %}Back{% endtrans %}</a>
+            {{ include('idea_crud/_delete_form.html.twig') }}
+        </div>
+    </div>
 {% endblock %}

@@ -1,6 +1,51 @@
 {% extends "layout.html.twig" %}
-{% block main %}
-   <h1>{% trans %}Welcome to Bucket-List!{% endtrans %}</h1>
-    <p>{% trans %}It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like). {% endtrans %}</p>
-{% endblock %}
 
+{% block title %}{% trans %}Home{% endtrans %} | Bucket-List{% endblock %}
+
+{% block main %}
+    <section class="home-hero">
+        <div class="home-hero__content">
+            <p class="home-kicker">{% trans %}Bucket-List{% endtrans %}</p>
+            <h1>{% trans %}Turn your ideas into things to experience{% endtrans %}</h1>
+            <p class="home-intro">
+                {% trans %}Keep your wishes, projects and future adventures in one clear place. Add an idea, organize it, then come back when it is time to make it happen.{% endtrans %}
+            </p>
+            <div class="home-actions">
+                {% if is_granted('IS_AUTHENTICATED_REMEMBERED') %}
+                    <a class="btn btn-primary" href="{{ path('idea_create') }}">{% trans %}+ New Idea{% endtrans %}</a>
+                    <a class="btn btn-secondary" href="{{ path('list') }}" style="color:#CBD5E1;border-color:rgba(255,255,255,.15);background:rgba(255,255,255,.07);">{% trans %}My List{% endtrans %}</a>
+                {% else %}
+                    <a class="btn btn-primary" href="{{ path('user_register') }}">{% trans %}Get Started{% endtrans %}</a>
+                    <a class="btn btn-secondary" href="{{ path('login') }}" style="color:#CBD5E1;border-color:rgba(255,255,255,.15);background:rgba(255,255,255,.07);">{% trans %}Login{% endtrans %}</a>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="home-hero__panel" aria-label="{% trans %}How it works{% endtrans %}">
+            <img src="{{ asset('Logo.png') }}" alt="" class="home-logo">
+            <ul>
+                <li>{% trans %}Write down your ideas{% endtrans %}</li>
+                <li>{% trans %}Sort them by category{% endtrans %}</li>
+                <li>{% trans %}Follow your personal list{% endtrans %}</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="home-highlights" aria-label="{% trans %}Bucket-List benefits{% endtrans %}">
+        <article>
+            <span class="num">01</span>
+            <h2>{% trans %}Simple{% endtrans %}</h2>
+            <p>{% trans %}A focused space to save an idea in a few seconds.{% endtrans %}</p>
+        </article>
+        <article>
+            <span class="num">02</span>
+            <h2>{% trans %}Organized{% endtrans %}</h2>
+            <p>{% trans %}Categories help you find your travel, sport or personal goals quickly.{% endtrans %}</p>
+        </article>
+        <article>
+            <span class="num">03</span>
+            <h2>{% trans %}Personal{% endtrans %}</h2>
+            <p>{% trans %}Your list stays connected to your account and your own ideas.{% endtrans %}</p>
+        </article>
+    </section>
+{% endblock %}

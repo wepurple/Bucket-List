@@ -1,22 +1,39 @@
 {% extends "layout.html.twig" %}
 
-{% block title %}{{ idea.name ?? 'Détail' }}{% endblock %}
+{% block title %}{{ idea.name ?? 'Détail' }} | Bucket-List{% endblock %}
 
 {% block main %}
     {% if idea is defined %}
-        <h1> {{idea.category.name ?? 'No category'}} </h1>
-       <h3>{{ idea.name }}</h3>
-       <div>{{ idea.description }}</div>
-       <p>{% trans %}Created on{% endtrans %} {{ idea.dateCreated ? idea.dateCreated|date("d/m/Y") : '—' }}</p>
-       <p>{% trans %}Author:{% endtrans %} {{ idea.author ?? '—' }}</p>
+        <div class="detail-card">
+            <div class="detail-category">{{ idea.category.name ?? 'No category' }}</div>
 
-       <a href="{{ path('app_idea_c_r_u_d_edit', {'id': idea.id}) }}"><button type="button">{% trans %}Edit{% endtrans %}</button></a>
-       
-       <form method="post" action="{{ path('app_idea_c_r_u_d_delete', {'id': idea.id}) }}" onsubmit="return confirm('{% trans %}Are you sure you want to delete this idea?{% endtrans %}');" style="display: inline;">
-           <input type="hidden" name="_token" value="{{ csrf_token('delete' ~ idea.id) }}">
-           <button type="submit">{% trans %}Delete{% endtrans %}</button>
-       </form>
-   
-       
-   {% endif %}
+            <h1 class="detail-title">{{ idea.name }}</h1>
+
+            {% if idea.description %}
+                <div class="detail-description">{{ idea.description }}</div>
+            {% endif %}
+
+            <div class="detail-meta">
+                <div class="detail-meta-item">
+                    <span class="detail-meta-label">{% trans %}Author{% endtrans %}</span>
+                    <span class="detail-meta-value">{{ idea.author ?? '—' }}</span>
+                </div>
+                <div class="detail-meta-item">
+                    <span class="detail-meta-label">{% trans %}Created on{% endtrans %}</span>
+                    <span class="detail-meta-value">{{ idea.dateCreated ? idea.dateCreated|date("d/m/Y") : '—' }}</span>
+                </div>
+            </div>
+
+            <div class="detail-actions">
+                <a class="btn btn-secondary" href="{{ path('list') }}">&#8592; {% trans %}Back to list{% endtrans %}</a>
+                <a class="btn btn-primary" href="{{ path('app_idea_c_r_u_d_edit', {'id': idea.id}) }}">{% trans %}Edit{% endtrans %}</a>
+                <form method="post" action="{{ path('app_idea_c_r_u_d_delete', {'id': idea.id}) }}"
+                      onsubmit="return confirm('{% trans %}Are you sure you want to delete this idea?{% endtrans %}');"
+                      style="display:inline;">
+                    <input type="hidden" name="_token" value="{{ csrf_token('delete' ~ idea.id) }}">
+                    <button type="submit" class="btn btn-danger">{% trans %}Delete{% endtrans %}</button>
+                </form>
+            </div>
+        </div>
+    {% endif %}
 {% endblock %}

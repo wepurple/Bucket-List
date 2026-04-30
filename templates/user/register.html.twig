@@ -1,12 +1,22 @@
 {% extends 'layout.html.twig' %}
 
-{% block title %}{% trans %} Enregistrement{% endtrans %}{% endblock %}
+{% block title %}{% trans %}Register{% endtrans %} | Bucket-List{% endblock %}
 
 {% block main %}
-    <h1>{% trans %}Register{% endtrans %}</h1>
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            <h1>{% trans %}Create an account{% endtrans %}</h1>
+            <p class="auth-subtitle">{% trans %}Start building your bucket list today.{% endtrans %}</p>
 
-    {{ form_start(registerForm)}}
-    {{form_widget(registerForm)}}
-        <button type="submit" class="btn btn-primary">{% trans %}Register{% endtrans %}</button>
-    {{ form_end(registerForm) }}
+            {{ form_start(registerForm) }}
+                {{ form_widget(registerForm) }}
+                <button type="submit" class="btn btn-primary" style="width:100%;margin-top:8px;">{% trans %}Register{% endtrans %}</button>
+            {{ form_end(registerForm) }}
+
+            <p class="auth-footer">
+                {% trans %}Already have an account?{% endtrans %}
+                <a href="{{ path('login') }}">{% trans %}Login{% endtrans %}</a>
+            </p>
+        </div>
+    </div>
 {% endblock %}

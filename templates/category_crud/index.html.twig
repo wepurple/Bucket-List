@@ -1,35 +1,41 @@
-<!DOCTYPE html>
+{% extends 'layout.html.twig' %}
 
-<title>Category index</title>
+{% block title %}{% trans %}Categories{% endtrans %} | Bucket-List{% endblock %}
 
-{% block body %}
-    <h1>Category index</h1>
+{% block main %}
+    <div class="page-header" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+        <div>
+            <h1>{% trans %}Categories{% endtrans %}</h1>
+            <p>{% trans %}Manage idea categories.{% endtrans %}</p>
+        </div>
+        <a class="btn btn-primary" href="{{ path('app_category_c_r_u_d_new') }}">{% trans %}+ New Category{% endtrans %}</a>
+    </div>
 
-    <table class="table">
-        <thead>
-            <tr>
-                <th>Id</th>
-                <th>Name</th>
-                <th>actions</th>
-            </tr>
-        </thead>
-        <tbody>
-        {% for category in categories %}
-            <tr>
-                <td>{{ category.id }}</td>
-                <td>{{ category.name }}</td>
-                <td>
-                    <a href="{{ path('app_category_c_r_u_d_show', {'id': category.id}) }}">show</a>
-                    <a href="{{ path('app_category_c_r_u_d_edit', {'id': category.id}) }}">edit</a>
-                </td>
-            </tr>
-        {% else %}
-            <tr>
-                <td colspan="3">no records found</td>
-            </tr>
-        {% endfor %}
-        </tbody>
-    </table>
-
-    <a href="{{ path('app_category_c_r_u_d_new') }}">Create new</a>
+    <div class="table-card">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>{% trans %}Name{% endtrans %}</th>
+                    <th>{% trans %}Actions{% endtrans %}</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for category in categories %}
+                    <tr>
+                        <td>{{ category.id }}</td>
+                        <td>{{ category.name }}</td>
+                        <td>
+                            <a class="btn btn-secondary btn-sm" href="{{ path('app_category_c_r_u_d_show', {'id': category.id}) }}">{% trans %}View{% endtrans %}</a>
+                            <a class="btn btn-secondary btn-sm" href="{{ path('app_category_c_r_u_d_edit', {'id': category.id}) }}">{% trans %}Edit{% endtrans %}</a>
+                        </td>
+                    </tr>
+                {% else %}
+                    <tr>
+                        <td colspan="3" style="text-align:center;color:var(--clr-muted);padding:32px;">{% trans %}No categories found.{% endtrans %}</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
 {% endblock %}

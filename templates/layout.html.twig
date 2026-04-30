@@ -3,43 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible"
-          content="ie=edge">
-    <title>
-        {% block title %}Bucket-List{% endblock %}
-    </title>
-    <link rel="stylesheet" href="{{ asset("css/app.css") }}">
-    <link href="https://fonts.googleapis.com/css?family=Roboto:400,700" rel="stylesheet">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>{% block title %}Bucket-List{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ asset("css/app.css") }}?v=2">
     <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
 </head>
 
-<body>
-<div class ="container">
-    <header>
-     {% if is_granted('IS_AUTHENTICATED_REMEMBERED') %}
-     <h1 class="welcome-message">{% trans with {'{username}': app.user.username} %}Bienvenue, {username} !{% endtrans %}</h1>
-     {%endif %}
-        <div class="site-title">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Antu_color-fill.svg">
-        <h1>Bucket-List</h1>
-        </div>
-        {%  include ('inc/nav.html.twig') %}
-        
-    </header>
-    <main>
+<body class="site-wrapper">
 
-    {% for label , messages in app.flashes %}
-            {% for message in messages %}
-                <div class="flash flash-{{ label }}">
-                    {{ message }}
-                </div>
-            {% endfor %}
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="site-title" href="{{ path('home') }}">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Antu_color-fill.svg" alt="">
+                <span>Bucket-List</span>
+            </a>
+            <div class="header-right">
+                {% if is_granted('IS_AUTHENTICATED_REMEMBERED') %}
+                    <span class="welcome-badge">{{ app.user.username }}</span>
+                {% endif %}
+                {% include 'inc/nav.html.twig' %}
+            </div>
+        </div>
+    </header>
+
+    {% for label, messages in app.flashes %}
+        {% for message in messages %}
+            <div class="flash-container">
+                <div class="flash flash-{{ label }}">{{ message }}</div>
+            </div>
         {% endfor %}
+    {% endfor %}
+
+    <main class="site-main">
         {% block main %}{% endblock %}
     </main>
-    <footer>
-        &copy; {{ "now"|date("Y") }} Bucket List
+
+    <footer class="site-footer">
+        &copy; {{ "now"|date("Y") }} Bucket-List &mdash; Turn your ideas into experiences.
     </footer>
-</div>
+
 </body>
 </html>

@@ -1,9 +1,17 @@
-{% extends 'layout.html.twig' %} 
-{% block title %}{% trans %}Add an idea!{% endtrans %} | {{ parent() }}{% endblock %} 
-{% block main %} 
-<h2>{% trans %}Add an Idea{% endtrans %}</h2> 
-   {{ form_start(ideaForm) }}
-   {{ form_widget(ideaForm) }}
-   <button type="submit" class="btn btn-primary">{% trans %}Add{% endtrans %}</button>
-   {{ form_end(ideaForm) }}
+{% extends 'layout.html.twig' %}
+
+{% block title %}{% trans %}Add an idea!{% endtrans %} | Bucket-List{% endblock %}
+
+{% block main %}
+    <div class="page-header">
+        <h1>{% trans %}Add an Idea{% endtrans %}</h1>
+        <p>{% trans %}What's your next adventure or dream?{% endtrans %}</p>
+    </div>
+
+    <div class="form-card">
+        {{ form_start(ideaForm) }}
+            {{ form_widget(ideaForm) }}
+            <button type="submit" class="btn btn-primary">{% trans %}Add Idea{% endtrans %}</button>
+        {{ form_end(ideaForm) }}
+    </div>
 {% endblock %}
